@@ -3,4 +3,4 @@
 
 * Midify recent commit with (Dont do this if you have alraedy pushed the commit to GitHub)  
 ```Git add .```  
-```git commit —amend```
+```git commit -—amend```
