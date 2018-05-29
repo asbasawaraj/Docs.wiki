@@ -9,7 +9,7 @@ In “Introduction” page you will see a list of things which ERPNext helps you
 
 ERPNext helps you prepare your Balance Sheet and Profit and Loss Statement, lets add this to the list.
 
-![](https://media.giphy.com/media/1TC4N6BuSNkCZ5h3g0/giphy.gif=250x250)
+![](https://media.giphy.com/media/1TC4N6BuSNkCZ5h3g0/giphy.gif | width=100 )
 
 ## 2. Any Pre-requisites?
 
