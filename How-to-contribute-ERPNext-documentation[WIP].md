@@ -68,11 +68,11 @@ Finally commit your changes.
 
 Fork ERPNext repo, add it as a remote and push your local changes by running below command...
 
-Git Push --set-upstream [Remote Name] [Branch Name]
+```git push --set-upstream [Remote Name] [Branch Name]```
 
 Ex:
 
-```git push --set-upstream origin documentation_introduction```
+```git push --set-upstream origin erpnext_documentation_introduction```
 
 
 ## 7. How to update official ERPNext documentation?
