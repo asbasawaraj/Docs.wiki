@@ -8,3 +8,16 @@ Then push to your fork to update the fork
 
 * Unadd all staged files
 ```git reset```
+
+* Git thinks about its data more like a
+stream of snapshots. This makes Git more like a mini filesystem with some incredibly powerful tools built on
+top of it, rather than simply a VCS. 
+
+* Everything in Git is check-summed before it is stored and is then referred to by that checksum.The mechanism that Git uses for this checksumming is called a SHA-1 hash.
+
+* Git comes with a tool called git config that lets you get and set configuration variables that control
+all aspects of how Git looks and operates. 
+
+* . /etc/gitconfig - Lowest priority - System wide
+* . ~/.gitconfig or ~/.config/git/config - Mid priority - User wide
+* .git/config - Highest Priority - Project wide
