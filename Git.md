@@ -21,3 +21,6 @@ all aspects of how Git looks and operates.
 * . /etc/gitconfig - Lowest priority - System wide
 * . ~/.gitconfig or ~/.config/git/config - Mid priority - User wide
 * .git/config - Highest Priority - Project wide
+
+```$ git config --global user.name "John Doe"
+$ git config --global user.email johndoe@example.com```
