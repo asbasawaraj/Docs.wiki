@@ -54,3 +54,7 @@ message = "Hello World"
 
 * `message.find('World')` - returns 6 - index where World starts
 
+Profiling : Technique to determine which part of code takes how much execution time.
+
+Check cProfile and gprof2dot works
+
