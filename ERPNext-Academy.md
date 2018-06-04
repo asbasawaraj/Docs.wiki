@@ -42,7 +42,7 @@ Fundamental problems being faced by GTPL
 
 
 ## Solution
-ERPNext is an integrated tool to efficiently capture, store, manage, retrieve, interpret and share data in a secure and reliable manner.
+<b>ERPNext is an integrated tool to efficiently capture, store, manage, retrieve, interpret and share data in a secure and reliable manner.</b>
 
 
 * All departments use different modules of same platform which eliminates the need for duplication of efforts
