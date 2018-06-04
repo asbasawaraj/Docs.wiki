@@ -53,21 +53,24 @@ ERPNext is an integrated tool to efficiently capture, store, manage, retrieve, i
 
 Let us start with the implementation. We will divide the implementation into four phases. 
 
-1. Setting up the system
+#### 1. Setting up the system
   * Installation wizard
   * Create users and roles
   * Permission
 
-2. Configuration
+#### 2. Configuration
   * Chart of Account and Chart of Cost Centre
-  *
-3. Customization
+  * System settings and Global Defaults
+  * Module Settings
+  * Email and Printing
+
+#### 3. Customisation
   * Custom fields
   * Custom reports
   * Print formats
   * Workflows
 
-4. Data import
+#### 4. Data import
   * Master Data
   * Opening Balances
 
