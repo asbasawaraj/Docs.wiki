@@ -22,5 +22,12 @@ all aspects of how Git looks and operates.
 * . ~/.gitconfig or ~/.config/git/config - Mid priority - User wide
 * .git/config - Highest Priority - Project wide
 
-```$ git config --global user.name "John Doe"
-$ git config --global user.email johndoe@example.com```
+```$ git config --global user.name "John Doe" ```
+
+```$ git config --global user.email johndoe@example.com ```
+
+* To ignore all changes in foundation/www/ folder add below line to .gitignore file
+`foundation/www/` - '/' at the end is important
+
+* To ignore all files with name ".DS_Store" add below line to .gitignore file
+`*.DS_Store*`
