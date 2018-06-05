@@ -1,0 +1,1 @@
+http://www.agiledata.org/essays/relationalDatabases.html
