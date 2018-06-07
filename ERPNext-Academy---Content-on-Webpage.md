@@ -1,7 +1,5 @@
 ## ERPNext Certification
-Tagline : Validate your expertise and improve your skills
-
-
+**Tagline** : Validate your expertise and improve your skills
 
 ### Who is the target audience of the certificate program?
 
@@ -13,6 +11,7 @@ ERPNext is a free and open source software.Anyone can provide ERPNext services.
 Certification sends a strong signal about your expertise to clients looking for ERPNext services.
 
 ### What is the process?
+
 * Session will last for 90 minutes
 * ERPNext Foundation authorised examiner will conduct the session
 * You will be provided with an instance of ERPNext
