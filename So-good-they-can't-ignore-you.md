@@ -86,3 +86,14 @@ Most passionate employees are not those who followed those passion into a positi
 
 #### Conclusion #3: Passion Is a Side Effect of Mastery
 
+SDT(Self-Determination Theory) tells us that motivation in workplace or elsewhere, requires that you fulfilling three psychological needs
+
+* Autonomy: feeling that you have control over your day, and that your actions are important
+* Competence: the feeling that you are good at what you do
+* Relatedness: the feeling of connection to other people.
+
+Autonomy and competence are related.
+
+Perhaps one reason that more experienced assistants enjoyed their work was because it takes time to build the competence and autonomy that generates this enjoyment.
+
+Follow your passion and you will be immediately happy is a myth.
