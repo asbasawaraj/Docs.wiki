@@ -1,5 +1,7 @@
 # Introduction
 
+### The Passion of the Monk
+
 * I had built up such an incredible fantasy about Zen practice and living in a Zen monastery.
 
 * Even after reaching the zenith of his passion, he was not experiencing the undiluted peace and happiness that had populated his daydreams.
@@ -7,6 +9,8 @@
 * Is key to happiness identifying your true calling and chasing after it with all the courage you can muster?
 
 * Fulfilling his dream to become a full-time Zen practitioner did not magically make his life wonderful.
+
+### A Quest Begins
 
 * How do people end up loving what they do?
 
