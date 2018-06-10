@@ -234,6 +234,28 @@ In serious study, materials can be deliberately chosen or adapted such that the 
 
 In tournament play, you are likely to draw an opponent who is either much better or much worse than yourself. Both situations minimise your skill improvement.
 
+Deliberate Practice(coined by Anders Ericsson): actively designed, typically by a teacher, for the sole purpose of effectively improving specific aspects of an individual's performance.
+
+When experts exhibit their superior performance in public their behaviour looks so effortless and natural that we are tempted to attribute it to special talents.
+
+if you just show up and work hard, you'll soon hit a performance plateau beyond which you fail to get any better.
+
+To successfully adopt craftsman mindset, therefore, we have to approach our jobs in the same way that Jordan approaches his guitar playing or Garry Kasparov his chess training - with a dedication to deliberate practice.
+
+### The Five Habits of a Craftsman
+
+Step 1: Decide What Capital Market You're In.
+
+Step 2: Identify Your Capital Type. 
+
+Step 3: Define "Good"
+
+Step 4: Stretch and Destroy
+
+Step 5: Be Patient
+
+
+
 
 
  
