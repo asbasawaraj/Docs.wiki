@@ -34,11 +34,11 @@ Passion hypothesis says key to occupational happiness is matching your job to ex
 
 If you had met a young Steve Jobs in the years leading upto the founding of Apple Computer, you wouldn't have pegged him as someone who was passionate about starting a technology company.
 
-Online other technology visionaries of his era, Jobs wasn't particularly interested in either technology or business as a student.
+Unlike other technology visionaries of his era, Jobs wasn't particularly interested in either technology or business as a student.
 
 He was something of a conflicted young man, seeking spiritual enlightenment and dabbing in electronics only when it promised to earn him quick cash.
 
-Their plans were circumspect and small-time. They weren't dreaming of taking over the world.
+Their plans were circumspect(=wary and unwilling to take risks) and small-time. They weren't dreaming of taking over the world.
 
 ### The Messy Lessons of Steve Jobs
 
@@ -60,7 +60,7 @@ Messy nature of Steve Jobs's path is more the rule than the exception.
 
 The key thing is to force yourself through the work, force the skills to come: that's the hardest phase.
 
-Your problem is your trying to judge all things in the abstract before you do them. That's your tragic mistake. 
+Your problem is you are trying to judge all things in the abstract before you do them. That's your tragic mistake. 
 
 People are in a rush to start their life, and it's sad.
 
@@ -101,3 +101,120 @@ Autonomy and competence are related.
 Perhaps one reason that more experienced assistants enjoyed their work was because it takes time to build the competence and autonomy that generates this enjoyment.
 
 Follow your passion and you will be immediately happy is a myth.
+
+## Chapter 3: Passion Is Dangerous
+
+Passion hypothesis can make you less happy.
+
+### The Birth of Passion Hypothesis
+
+Young generation expects work to be not just job but an adventure, a venue for self-development and self-expression and something that provides a satisfying fit with their assessment of their talents.
+
+Passion hypothesis convinces people that somehow there is a magic "right" job waiting for them, and that if they find it, the'll immediately recognise that this is the work they were meant to do.
+
+When that fails chronic job-hopping and crippling self-doubt follows.
+
+### Beyond Passion
+
+For some people, following their passion works.
+
+For most people, "follow your passion" is bad advice.
+
+# Rule #2: Be So Good They Cant Ignore You
+
+## Chapter 4: The Clarity of the Craftsman
+
+Two different approaches to thinking about work are,
+
+Craftsman mindset: Focus on what value you are producing in your work.
+
+Passion mindset: Focus on what value your job offers you.
+
+### Upstairs at the Bluegrass Frat House
+
+He starts by playing slow enough that he can get the effects he desires. Then he adds speed - just enough that he can't quite make things work.
+
+Practice with intensity, play a little faster than you'r comfortable. 
+
+### The Craftsman Mindset
+
+Eventually you are so experienced that there's a confidence that comes out.
+
+Focus on becoming better.
+
+Create something meaningful and then present it to the world.
+
+Obsessive focus on quality of what you produce is the rule.
+
+The tape doesn't lie.
+
+Output centric approach.
+
+### The Passion Mindset
+
+When you focus only on what your work offers you, it makes you hyperaware of what you don't like about it.
+
+"Who am I" and "What do I really like" are essentially impossible to confirm.
+
+"Is this really who I am" and "Do I love this" rarely reduce to yes-or-no responses.
+
+Passion mindset is almost guaranteed to keep you perpetually unhappy and confused.
+
+### Adopting the craftsman mindset
+
+The craftsman mindset offers clarity and the passion mindset offers swamp of ambiguous and unanswerable questions.
+
+No one owes you a great career, you need to earn it.
+
+You should emulate craftsman mindset.
+
+The cloud of external distractions.
+
+Regardless of how you feel about your job right now, adopting the craftsman mindset will be the foundation on which you'll build a compelling career.
+
+In reality, you adopt the craftsman mindset first and then passion follows.
+
+## Chapter 5: The Power of Career Capital
+
+The traits that make a great job great are rare and valuable and therefore you need to build rare and valuable skills(career capital).
+
+### The Economics of Great Jobs
+
+#### Traits That Define Great Work
+
+* **Creativity**
+* **Impact**
+* **Control**
+
+If you want something that is both rare and valuable, you need to have something rare and valuable in return - This is supply and demand.
+
+Jobs produced something of great value and in return his career got an injection of creativity, impact, and control.
+
+Glass exchanged a collection of hard won, rare and valuable skills for his fantastic job.
+
+#### The Career Capital Theory of Great Work
+
+* **The traits that define great work are rare and valuable**
+* **If you want these traits, you need rare and valuable skills (or career capital) to offer.**
+* **The craftsman mindset, with its relentless focus on becoming *"so good they cant ignore you,"* is a good strategy well suited for acquiring career capital.**
+
+You need to get good in order to get good things in your working life.
+
+### From Courage to Food Stamps
+
+courage culture: The biggest obstacle between you and the work you love is a lack of courage - the courage required to step away from "other peoples definition of success" and to follow your dream.
+
+Downside of passion mindset is that it strips away merit.
+
+Career capital theory tells us that great work just doesn't require great courage but also skills of great and real value.
+
+### When Craftsmanship Fails
+
+####Three Disqualifiers For Applying The Craftsman Mindset
+
+1. The job presents few opportunities to distinguish yourself by developing relevant skills that are rare and valuable
+1. The job focuses on something that you think is useless or perhaps even actively bad for the world
+2. The job forces you to work with people you really dislike.
+ 
+
+
