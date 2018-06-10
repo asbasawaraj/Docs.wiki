@@ -210,7 +210,7 @@ Career capital theory tells us that great work just doesn't require great courag
 
 ### When Craftsmanship Fails
 
-####Three Disqualifiers For Applying The Craftsman Mindset
+#### Three Disqualifiers For Applying The Craftsman Mindset
 
 1. The job presents few opportunities to distinguish yourself by developing relevant skills that are rare and valuable
 1. The job focuses on something that you think is useless or perhaps even actively bad for the world
