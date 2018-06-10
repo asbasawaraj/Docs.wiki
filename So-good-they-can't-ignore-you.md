@@ -215,6 +215,27 @@ Career capital theory tells us that great work just doesn't require great courag
 1. The job presents few opportunities to distinguish yourself by developing relevant skills that are rare and valuable
 1. The job focuses on something that you think is useless or perhaps even actively bad for the world
 2. The job forces you to work with people you really dislike.
+
+## Chapter 7: Becoming a Craftsman
+
+Introduction of deliberate practice, the key strategy to acquiring career capital, and how to integrate deliberate practice in working life.
+
+### Why Is Jordan Tice Better Guitar Player Than Me?
+
+Not only did Jordan's early practice require him to constantly stretch himself beyond what was comfortable, but it was also accompanied by instant feedback.
+
+The difference in strategy that separates average guitar players and stars is stretching abilities and immediately receiving feedback.
+
+### How To Become a Grand Master
+
+Hours spent in serious study of the game was not just the most important factor in predicting chess skill, it dominated the other factors.
+
+In serious study, materials can be deliberately chosen or adapted such that the problems to be solved are at a level that is appropriately challenging and feedback is immediate.
+
+In tournament play, you are likely to draw an opponent who is either much better or much worse than yourself. Both situations minimise your skill improvement.
+
+
+
  
 
 
