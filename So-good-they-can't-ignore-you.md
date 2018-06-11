@@ -222,37 +222,81 @@ Introduction of deliberate practice, the key strategy to acquiring career capita
 
 ### Why Is Jordan Tice Better Guitar Player Than Me?
 
+There is a mental strain that accompanies feeling your way through a tune that's not ingrained in your muscle memory.
+
 Not only did Jordan's early practice require him to constantly stretch himself beyond what was comfortable, but it was also accompanied by instant feedback.
 
 The difference in strategy that separates average guitar players and stars is stretching abilities and immediately receiving feedback.
 
 ### How To Become a Grand Master
 
+In the book Outliers, Malcolm Gladwell popularised the 10,000 hour rule or 10 year rule.
+
+Tournamaent play vs serious study.
+
 Hours spent in serious study of the game was not just the most important factor in predicting chess skill, it dominated the other factors.
+
 
 In serious study, materials can be deliberately chosen or adapted such that the problems to be solved are at a level that is appropriately challenging and feedback is immediate.
 
 In tournament play, you are likely to draw an opponent who is either much better or much worse than yourself. Both situations minimise your skill improvement.
 
+Chess tournament play is enjoyable and exciting but doesn't necessarily improve skills.
+
 Deliberate Practice(coined by Anders Ericsson): actively designed, typically by a teacher, for the sole purpose of effectively improving specific aspects of an individual's performance.
 
 When experts exhibit their superior performance in public their behaviour looks so effortless and natural that we are tempted to attribute it to special talents.
 
-if you just show up and work hard, you'll soon hit a performance plateau beyond which you fail to get any better.
+If you just show up and work hard, you'll soon hit a performance plateau beyond which you fail to get any better.
 
 To successfully adopt craftsman mindset, therefore, we have to approach our jobs in the same way that Jordan approaches his guitar playing or Garry Kasparov his chess training - with a dedication to deliberate practice.
 
+### Alex Berger Craves Criticism and Mike Jackson Doesn't Check E-mail
+
+The reason Alex was on the fast track was his debate-champ-style obsession with improving.
+
+In each stage of his path to becoming a venture capitalist, Mike Jackson threw himself into a project beyond his current capabilities and then hustled to make it happen.
+
+At the beginning of each week I figure out how much time I want to spend on different activities, then I track it so I can see how close I came to my targets.
+
+I want to spend time on what's important, instead of what's immediate.
+
 ### The Five Habits of a Craftsman
+
+Deliberate practice is a highly technical process.
 
 Step 1: Decide What Capital Market You're In.
 
+* Winner-take-all: build up the only one type of capital(Alex Berger)
+* Auction: build up a diverse collection of capital(Mike Jackson)
+
 Step 2: Identify Your Capital Type. 
+
+A useful heuristic in auction market is to seek open gates - opportunities to build capital that are open to you.
+
+Advantage of open gates is that they get you farther faster in terms of acquiring career capital.
 
 Step 3: Define "Good"
 
+You need clear goals.
+
+Deliberate practice required good goals.
+
 Step 4: Stretch and Destroy
 
+Doing things we know how to to do well is enjoyable, and that's exactly the opposite of what deliberate practice demands(DP is opposite of enjoyable).
+
+Deliberate practice is above all an effort to focus and concentrate.
+
+When I am learning a new mathematical technique - a classic case of DP - the uncomfortable sensation in my head is best approximated as a physical strain, as if my neurons are physically re-forming into new configurations.
+
+Pushing past what's uncomfortable is one part of DP, other is embracing honest feedback - even if it destoys hat you thought was good
+
 Step 5: Be Patient
+
+Diligence is less about paying attention to your main pursuit, and more about your willingness to ignore other pursuits that pop-up along the way to distract you.
+
+Acquiring career capital can take time.
 
 
 
