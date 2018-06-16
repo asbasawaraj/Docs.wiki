@@ -1,5 +1,7 @@
 * http://www.agiledata.org/essays/relationalDatabases.html
 
+* https://bytefish.de/blog/first_steps_with_sqlalchemy/
+
 * A database is a relatively lightweight object in MySQL.
 A single server can support many databases. In order to query or modify the
 content of a particular database a user must **use or connect** to the particular database.
