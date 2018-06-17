@@ -14,11 +14,13 @@
 
 * enter `exit()` or `ctrl+D` to exit interactive prompt
 
+* Use CTRL+L to clean the python prompt screen
+
 * Start a line with `#` to make it a single line comment
 
 * No `;` to end lines, just white spaces
 
-* variavble names in small cases, if need multiple works use `_`
+* variable names in small cases, if need multiple works use `_`
 
 ## Strings
 
