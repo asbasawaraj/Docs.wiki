@@ -150,7 +150,7 @@ The left side is a tuple of variables; the right side is a tuple of expressions.
 ValueError: too many values to unpack
 ```
 
-* More generally, the right side can be any kind of sequence (string, list or tuple). For example, to split an email address into a user name and a domain, you could write:
+* More generally, the right side can **be any kind of sequence (string, list or tuple).** For example, to split an email address into a user name and a domain, you could write:
 ```
 >>> addr = 'monty@python.org'
 >>> uname, domain = addr.split('@')
@@ -163,6 +163,37 @@ monty
 >>> print domain
 python.org
 ```
+
+## Tuples as return values
+
+* Strictly speaking, a function can only return one value, but if the value is a tuple, the effect is the same as returning multiple values. For example, if you want to divide two integers and compute the quotient and remainder, it is inefficient to compute x/y and then x%y. It is better to compute them both at the same time.
+
+* The built-in function divmod takes two arguments and returns a tuple of two values, the quotient and remainder. You can store the result as a tuple:
+```
+>>> t = divmod(7, 3)
+>>> print t
+(2, 1)
+```
+
+* Or use tuple assignment to store the elements separately:
+```
+>>> quot, rem = divmod(7, 3)
+>>> print quot
+2
+>>> print rem
+1
+```
+
+* Here is an example of a function that returns a tuple:
+```
+def min_max(t):
+    return min(t), max(t)
+```
+max and min are built-in functions that find the largest and smallest elements of a sequence. min_max computes both and returns a tuple of two values.
+
+
+
+
 
 
 
