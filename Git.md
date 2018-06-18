@@ -6,6 +6,15 @@ Then push to your fork to update the fork
 ```Git add .```  
 ```git commit -—amend```
 
+or
+
+```git commit --amend --no-edit``` - To not edit commit message
+
+If already pushed to GitHub use
+
+```git push -f origin some_branch```
+
+
 * Unadd all staged files
 ```git reset```
 
