@@ -31,3 +31,9 @@ all aspects of how Git looks and operates.
 
 * To ignore all files with name ".DS_Store" add below line to .gitignore file
 `*.DS_Store*`
+
+* git diff
+
+![screen shot 2018-06-18 at 9 20 17 am](https://user-images.githubusercontent.com/11595602/41517497-f83bb4aa-72d8-11e8-9a91-19f23065ea12.png)
+
+
