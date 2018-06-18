@@ -36,4 +36,8 @@ all aspects of how Git looks and operates.
 
 ![screen shot 2018-06-18 at 9 20 17 am](https://user-images.githubusercontent.com/11595602/41517497-f83bb4aa-72d8-11e8-9a91-19f23065ea12.png)
 
+* Setup a feature branch on remote and push
+
+```git push -u origin certification```
+
 
