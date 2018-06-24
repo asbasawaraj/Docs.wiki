@@ -31,6 +31,7 @@ message = ' He said "Hello" '
 
 Multiline strings
 my_multiline_string = """ Hello,
+
 How are you"""
 
 * Length of string
@@ -268,6 +269,62 @@ The output of this loop is:
 1 b
 2 c
 ```
+
+## 12.6  Dictionaries and tuples
+
+Dictionaries have a method called items that returns a list of tuples, where each tuple is a key-value pair(In Python 3, items returns an iterator, but for many purposes, iterators behave like lists.).
+```
+>>> d = {'a':0, 'b':1, 'c':2}
+>>> t = d.items()
+>>> print t
+[('a', 0), ('c', 2), ('b', 1)]
+```
+
+As you should expect from a dictionary, the items are in no particular order.
+
+Combining dict with zip yields a concise way to create a dictionary:
+```
+>>> d = dict(zip('abc', range(3)))
+>>> print d
+{'a': 0, 'c': 2, 'b': 1}
+```
+
+Combining dict with zip yields a concise way to create a dictionary:
+```
+>>> d = dict(zip('abc', range(3)))
+>>> print d
+{'a': 0, 'c': 2, 'b': 1}
+```
+
+Combining items, tuple assignment and for, you get the idiom for traversing the keys and values of a dictionary:
+```
+for key, val in d.items():
+    print val, key
+The output of this loop is:
+
+0 a
+2 c
+1 b
+```
+Again.
+
+
+It is common to use tuples as keys in dictionaries (primarily because you can’t use lists). For example, a telephone directory might map from last-name, first-name pairs to telephone numbers. Assuming that we have defined last, first and number, we could write:
+
+```directory[last,first] = number```
+The expression in brackets is a tuple. We could use tuple assignment to traverse this dictionary.
+```
+for last, first in directory:
+    print first, last, directory[last,first]
+```
+This loop traverses the keys in directory, which are tuples. It assigns the elements of each tuple to last and first, then prints the name and corresponding telephone number.
+
+
+
+
+
+
+
 
 
 
