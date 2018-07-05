@@ -174,6 +174,21 @@ alter table `tabStock Ledger Entry` add index batch_item_warehouse (batch_no, it
 
 You can then run the query again and see the impact!
 
+## Gunicorn Workers
+
+ERPNext uses Gunicorn HTTP server in production mode.
+
+Number of Gunicorn workers is specified in common_site_config.json file in frappe-bench/sites folder.
+
+If you have installed ERPNext using easy install script, then the script will have set the appropriate number of workers already.
+
+If you have installed ERPNext manually, then you need to set it. Default value is 1.
+
+Also if you resize your VPS, you need to adjust the number of workers accordingly.
+
+
+
+
 ### Don't forget the PR
 
 > Important: If you find a bottleneck, you can to fix this for everyone by sending a pull request 😊. If everyone does the same, there is less chance of you hitting bottlenecks and your user breathing down your neck!
