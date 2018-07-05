@@ -180,6 +180,8 @@ ERPNext uses [Gunicorn](http://gunicorn.org/) HTTP server in production mode.
 
 For optimal performance the number of Gunicorn workers needs to be set according to the number of CPU cores your serve has.
 
+Recommended number is ```2 * num_cores + 1```.
+
 It is specified in common_site_config.json file in frappe-bench/sites folder.
 
 If you have installed ERPNext using easy install script, then the [script](https://github.com/frappe/bench/blob/73994eeb9490b518bbb7856aee1fbdee82deb7bd/bench/config/common_site_config.py#L52) will have set the appropriate number of workers already.
