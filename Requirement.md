@@ -4,3 +4,6 @@
 4. Make a form for Committee and assign members randomly.
 5. Make LIC Report Form with print format for Report and Letter to college.
 6. College Affiliation Status Form
+
+
+How to apply permissions on files
