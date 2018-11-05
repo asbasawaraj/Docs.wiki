@@ -50,3 +50,33 @@ all aspects of how Git looks and operates.
 ```git push -u origin certification```
 
 
+
+##Git Workflows
+
+1. Centralized Workflow
+
+Everyone has push access to the central repo.
+
+Git makes sure that no one overwrites others code.
+
+
+
+
+2. Integration-Manager Workflow
+
+Every developer forks the upstream.
+
+Sends his/her feature to his public clone.
+
+From the public clone, a Pr is sent to official repo.
+
+3. Dictator and Lieutenants Workflow
+
+
+1. Regular developers work on their topic branch and rebase their work on top of master. The
+master branch is that of the reference repository to which the dictator pushes.
+2. Lieutenants merge the developers' topic branches into their master branch.
+3. The dictator merges the lieutenants' master branches into the dictator’s master branch.
+4. Finally, the dictator pushes that master branch to the reference repository so the other
+developers can rebase on it.
+
