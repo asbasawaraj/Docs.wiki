@@ -51,18 +51,19 @@ all aspects of how Git looks and operates.
 
 
 
-##Git Workflows
+## Git Workflows
 
-1. Centralized Workflow
+### 1. Centralized Workflow
 
 Everyone has push access to the central repo.
 
 Git makes sure that no one overwrites others code.
 
+![screen shot 2018-11-05 at 5 30 43 pm](https://user-images.githubusercontent.com/11595602/47997294-51f54900-e121-11e8-8125-af219af79b06.png)
 
 
 
-2. Integration-Manager Workflow
+### 2. Integration-Manager Workflow
 
 Every developer forks the upstream.
 
@@ -70,7 +71,10 @@ Sends his/her feature to his public clone.
 
 From the public clone, a Pr is sent to official repo.
 
-3. Dictator and Lieutenants Workflow
+![screen shot 2018-11-05 at 5 32 38 pm](https://user-images.githubusercontent.com/11595602/47997341-7ea96080-e121-11e8-8639-a5ff7823b0ef.png)
+
+
+### 3. Dictator and Lieutenants Workflow
 
 
 1. Regular developers work on their topic branch and rebase their work on top of master. The
@@ -79,4 +83,7 @@ master branch is that of the reference repository to which the dictator pushes.
 3. The dictator merges the lieutenants' master branches into the dictator’s master branch.
 4. Finally, the dictator pushes that master branch to the reference repository so the other
 developers can rebase on it.
+
+![screen shot 2018-11-05 at 5 33 32 pm](https://user-images.githubusercontent.com/11595602/47997367-9680e480-e121-11e8-9968-648a61bc6c10.png)
+
 
