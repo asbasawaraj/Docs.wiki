@@ -2,7 +2,7 @@
 
 ```python --version```
 
-* `python` command uses python2 be dafault
+* `python` command uses python2 by dafault
 
 * Use ```python3``` command to use python3
 
@@ -20,7 +20,7 @@
 
 * No `;` to end lines, just white spaces
 
-* variable names in small cases, if need multiple works use `_`
+* variable names in small cases, if need multiple words use `_`
 
 ## Strings
 
