@@ -27,7 +27,16 @@ Leaves Js running in the background
 ```alert(5.5 + 4.5)```
 15. Type below in the console
 ```var date = new Date()
-alert("Today is " + date)
+alert("Today is " + date)```
+
+16. Type below in the console
+```date = new Date()
+document.body.innerHTML = "<h1> Today's date is " + date + "</h1>"
+```
+17. Type below in the console
+```date = new Date()
+document.body.innerHTML = "<h1> Today's date is " + date.getDate() + "/" + (date.getMonth() + 1 ) + "/" + date.getFullYear() + "</h1>"
+```
 
  
 
