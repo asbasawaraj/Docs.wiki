@@ -25,9 +25,11 @@ Leaves Js running in the background
 ```alert(“hello”)```
 14. Type below in the console
 ```alert(5.5 + 4.5)```
+
 15. Type below in the console
 ```var date = new Date()
-alert("Today is " + date)```
+alert("Today is " + date)
+```
 
 16. Type below in the console
 ```date = new Date()
