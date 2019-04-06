@@ -20,7 +20,7 @@ Leaves Js running in the background
 9. Js is an interpreted language and not compiled
 10. Cmd + opt + i or right click and ‘Inspect’ -> opens chrome dev tools
 11.Cmd + opt + j -> opens console directly
-12. Console is command line for browser
+12. The console is command line for browser
 13. Type below in the console
 ```alert(“hello”)```
 14. Type below in the console
