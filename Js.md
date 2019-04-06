@@ -14,15 +14,22 @@ Leaves Js running in the background
 4. Babel is a transpiler which converts new js(ES6) into old js (ES5.1)
 
 5. jQuery = library of javascript functions
-6. Js Frameworks = React, Angular JS and Vue.js are frontend application framework
-7. Traditional frameworks generate the pages on the server and send them to browser whereas above mentioned frameworks run in the browser and pull the data and hence are really fast
-8. Node.js = Javascript runtime environment or platform which allows js to be used as a server side programming language
+6. Js Frameworks = React, Angular JS and Vue.js are a frontend application framework
+7. Traditional frameworks generate the pages on the server and send them to browser whereas above-mentioned frameworks run in the browser and pull the data and hence are really fast
+8. Node.js = Javascript runtime environment or platform which allows js to be used as a server-side programming language
 9. Js is an interpreted language and not compiled
 10. Cmd + opt + i or right click and ‘Inspect’ -> opens chrome dev tools
-7. Cmd + opt + j -> opens console directly
-8. Console is command line for browser
-9. Type below in console
-	alert(“hello”)
+11.Cmd + opt + j -> opens console directly
+12. Console is command line for browser
+13. Type below in the console
+```alert(“hello”)```
+14. Type below in the console
+```alert(5.5 + 4.5)```
+15. Type below in the console
+```var date = new Date()
+alert("Today is " + date)
+
+ 
 
 
 
