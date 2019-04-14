@@ -116,6 +116,70 @@ This will defer the execution until the rendering of html is completed even if j
 is s multi line comment*/
 ```
 
+28. If a variable is assigned without explicitly declaring it by using ```var``` keyword, then it has global scope.
+
+29. JS is weekly typed language.
+
+30. Numeric, String, Bool(true and false), null is absence of value, undefined (when you create a variable but dont set any value its undefined)
+
+31. \ is escape character
+
+32. typeof operator can be used to find the datatype of a variable
+```typeof x```
+
+33. If a variable assigned with null value and typeof operator is run on that variable, it return object
+```var emptyInside = null;
+console.log(typeof emptyInside)
+```
+34. If a variable is declared and no value is set, and typeof operator is run on that variable, it return undefined
+```var emptyInside = null;
+console.log(typeof emptyInside)
+```
+
+35. Plus is the only arithmetic operator that also acts as a string operator. If one of the operands is string, all operands are treated as strings.
+
+36. -, * and / are pure arithmetoc operators. If posiible js will convert the strings into numbers and apply the operations.
+
+37. If any arithmetic operators find a string which cannot be converted to numbers, the operation returns NaN.
+
+38. If condition
+``` 
+if (something){
+    Do something;
+}
+```
+
+39. If else condition
+``` 
+if (something){
+    Do something;
+} else {
+    Do something else;
+}
+```
+
+40. = is assignment, == is equality and ==== strict equality
+
+41. && is logical and 
+
+42. || is logical or
+
+43. If a equal b or c equal d but not both
+if (a == b || c == d) && ( (a == b) != (c == d) )
+
+44. Ternary operator
+if (a==b) ? console.log("a is equal to b") : console.log("a is not equal to b");
+
+45. Declaring an array
+```
+my_ar1 = [1,2,3]
+my_ar2 = new Array(1,2.00,"Three")
+```
+
+
+
+
+
  
 
 
