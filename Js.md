@@ -100,7 +100,22 @@ This load js file along side html is loaded. render blocking happens only when t
 ```
 This will defer the execution until the rendering of html is completed even if js is referenced in html.
 
-26. 
+26. js is case sensitive
+
+27. camelCase is the convention
+* variables start with lower case ``` var greenDuck;```
+* Objects and class start with capital letter ```var date = new Date();```
+* Constants are all-caps ```const = CONSTANTLYUPPERCASE;```
+* Adding semi colon at the end of each line is a convention
+* Use comments liberally
+* Single line comment ```// this is a single line comment```
+* Multiline comment 
+```
+/* This
+
+is s multi line comment*/
+```
+
  
 
 
