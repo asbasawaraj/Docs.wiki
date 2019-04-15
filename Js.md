@@ -175,6 +175,7 @@ if (a==b) ? console.log("a is equal to b") : console.log("a is not equal to b");
 ```
 my_ar1 = [1,2,3]
 my_ar2 = new Array(1,2.00,"Three")
+typeof my_ar1 // returns object
 ```
 
 46. Objects have property and methods
