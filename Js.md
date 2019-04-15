@@ -85,7 +85,7 @@ Such js files need to be referenced in the html page with script tag as shown be
 <script src="script.js">
 </script>
 ```
-23. When the browser encounters a script tag, it stops the rendering and downloads and executes the js file and then continues the rendering as the js may change the html/js it is about to render. This is called **JS render blocking** and it can slowdown the website significantly.
+23. When the browser encounters a script tag, it stops the rendering, downloads script and executes the js file and then continues the rendering as the js may change the HTML/CSS it is about to render. This is called **JS render blocking** and it can slowdown the website significantly.
 
 HTTP2 solves js render blocking problem by simaltanously downloading multiple assets.
 
