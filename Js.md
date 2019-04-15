@@ -176,6 +176,34 @@ my_ar1 = [1,2,3]
 my_ar2 = new Array(1,2.00,"Three")
 ```
 
+46. Objects have property and methods
+* property: Meta information about the object
+* Method: Function that belongs to the object
+
+47. ```length``` is a property of an array, not a function.
+
+48. Methods of an array
+```array.reverse``` - Reverses the elements
+
+```array.shift``` - Removes the first value
+
+```array.unshift("value", "value2")``` - Add comma-separated list of values to the front of the array
+
+```array.pop()``` - Remove the last value of the array
+
+```array.push("value1","value2")``` - Add comma-separated list of values to the end of the array
+
+```array.splice(position, number_of_elements)``` - Find the specified position (pos) and remove n number of items from the array
+
+```var new_array = array.slice()``` - Returns a copy of array
+
+```array.indexOf("search_value",start_from_this_index)``` - Searches and return index
+
+```array.join(seperator)``` - Returns the items in an array as a comma separated string. The separator argument can be used to change the comma to something else
+
+
+
+
 
 
 
